@@ -48,3 +48,5 @@ Q9：能不能自己修改杠杆倍数或单笔仓位比例？
 • 重启交易程序：systemctl restart crypto-bot
 • 紧急停止程序：systemctl stop crypto-bot
 • 重新修改 API 密钥：cd /root/orca-strategy && ./set_api.sh
+
+提示：公开分享和学习的共享版；代安装的是VIP版；带单的是高端版。
